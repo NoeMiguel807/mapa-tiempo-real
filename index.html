@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mapa en Tiempo Real</title>
+
+    <!-- MAPBOX -->
+
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.css"
+          rel="stylesheet">
+
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.js"></script>
+
+    <!-- FIREBASE -->
+
+    <script type="module"
+            src="script.js"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div id="panel">
+
+        <h2>Ubicación en Tiempo Real</h2>
+
+        <div id="info">
+
+            Esperando ubicación...
+
+        </div>
+
+    </div>
+
+    <div id="map"></div>
+
+    <div id="historial">
+    <h2>Historial</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Latitud</th>
+                <th>Longitud</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaHistorial">
+        </tbody>
+    </table>
+</div>
+</body>
+
+</html>
